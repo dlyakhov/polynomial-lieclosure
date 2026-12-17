@@ -1,0 +1,13 @@
+PASS Palomar metadata and provenance substantive-development
+PASS schema formalization.yaml
+PASS schema CITATION.cff
+PASS license LICENSE
+PASS Lean source policy {'schema_version': 1, 'module_required': True, 'maximum_lines': 10000, 'files_checked': 291}
+PASS Comparator configuration and alignment
+PASS supported toolchain v4.35.0
+PASS all 9 dependency revisions
+PASS both workflow request templates using synthetic repository identifiers
+PASS con-ron binary SHA-256 matches PalomarSubmission 371b10270cd842146ac1d535cfa756092da526ff
+PASS local links
+PASS: 291 modular Lean files, 288 modules in the solver import closure.
+PASS: all 288 originals match the Stage38D release manifest and archive.

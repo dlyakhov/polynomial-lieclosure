@@ -1,0 +1,127 @@
+{
+  "checked_on": "2026-12-17",
+  "source_version": "0.1.0",
+  "companion": "https://arxiv.org/abs/2612.26469v1",
+  "local_checks": "PASS",
+  "palomar_remote_preflight": "NOT_RUN",
+  "registry_submission": "NOT_SUBMITTED",
+  "public_github_commit": null,
+  "source": {
+    "stage38d_sha256": "64804ece1cc2691afe2c3dd9271dd6849e3b6960ccd6d31e755ec45fd65b25b1",
+    "original_solver_modules_verified": 288,
+    "uniform_port_only": 280,
+    "additional_edits": 8,
+    "comparator_modules": 2,
+    "test_modules": 1,
+    "lean_module_files": 291,
+    "max_lines": 470,
+    "challenge_lines": 142,
+    "intentional_challenge_placeholders": 10,
+    "solution_placeholders": 0
+  },
+  "toolchain": {
+    "lean": "leanprover/lean4:v4.35.0",
+    "lean_commit": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lake": "5.0.0-src+eb6cafb",
+    "pinned_dependencies": {
+      "plausible": "dfa4f38190d07c37e315953e08b90fe2d95b3c24",
+      "LeanSearchClient": "d6b4c7be5be75ec4917c873ac50c756dc1436372",
+      "importGraph": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93",
+      "proofwidgets": "df72b022e558978a1c50264cfc4d7fec86fa8e04",
+      "aesop": "4a174c490d8707121c4a9290800489f105d85e07",
+      "Qq": "dce0ad79c486cb1fb504af04f953c3466b0c6db8",
+      "batteries": "66e469188fe07963e5cf666c7d4433f45b8131c5",
+      "Cli": "c24fe6078c630e89b489bffe59b3e20ac30d12c8",
+      "mathlib": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    }
+  },
+  "local_build": {
+    "status": "PASS",
+    "jobs": 3976,
+    "lint_and_deprecation_warnings": 80,
+    "challenge_placeholder_warnings": 10
+  },
+  "local_comparator": {
+    "status": "PASS",
+    "source_configuration": "comparator.json",
+    "compared_theorems": 8,
+    "compared_definitions": 2,
+    "axiom_allowlist": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "precomputed_exports": false,
+    "sandbox": "Offline namespaces with COMPARATOR_BWRAP as documented in README.md",
+    "lean_kernel": "PASS",
+    "nanoda": "PASS",
+    "nanoda_sha256": "cbf13950fc4a48f635a0beceeb5ed32dd82568b870cfd081b6391c1f2cf02ba5",
+    "con-ron": {
+      "status": "PASS",
+      "release": "v4.37.0-rc2",
+      "binary_sha256": "ef7244959fe53aa85dfab5ce08ae0d53c3830f24258871620c8c10957287d5de",
+      "options": [
+        "--jobs=2",
+        "--verified"
+      ],
+      "accepted_declaration_records": 62509
+    }
+  },
+  "regression": {
+    "status": "PASS",
+    "axiom_checks": {
+      "compared_theorems": 8,
+      "api": 44,
+      "regression": 13
+    },
+    "runtime_dimensions": {
+      "empty": 0,
+      "quadratic": 3
+    },
+    "kernel_replays": 4,
+    "kernel_negative_controls": 5,
+    "hermite": {
+      "kind": "C3",
+      "code": "3250",
+      "tested": [
+        "replay",
+        "solveWithHint"
+      ],
+      "exhaustive_search_benchmarked": false
+    },
+    "invalid_hint_finite_fallback": true,
+    "readme_example": true
+  },
+  "metadata": {
+    "author_and_maintainer": "Dmitry Lyakhov",
+    "license": "Apache-2.0",
+    "formalization_yaml_schema": "v0.4",
+    "cff_schema": "1.2.0",
+    "local_validation": "PASS",
+    "palomar_submission_revision": "371b10270cd842146ac1d535cfa756092da526ff",
+    "official_workflow_ran": false
+  },
+  "file_sha256": {
+    ".github/workflows/palomar-preflight.yml": "fd7d99944ac98bae7ab1478e254c2425c8ac6eb69bd5b3ca5d5ad65c73b34128",
+    "CITATION.cff": "b983a699ba0abc78d38c44ec82d00965856b2225e1df1951147ac969badbe9b3",
+    "Challenge.lean": "dc3afcf5c1e1ea44c9f2a81bd395013d0ab6cd929c0cac7bf71be90178863000",
+    "LICENSE": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+    "Solution.lean": "88c02ef5fcf23c5f61097230eee2df40cdf9725e2c8410cf44d247e62196e332",
+    "Tests/Regression.lean": "740c91bb161a0091f4b5933e5b055527709c2cfb7ef802061e1e2546ffc2453c",
+    "comparator.json": "7ea7f3133b0d3b90fc42dd39c3898e64c09766e02b84e6366ee0bbb55054d9aa",
+    "formalization.yaml": "8d9af7e563c570920d9040300006afc6796bc105f579967a62e53dee8d2df933",
+    "lake-manifest.json": "8241896f3da0494a3a320b8edad0bab842c7a483bb151e33c539b95f64a632ba",
+    "lakefile.toml": "6b115d6c59a8cbe7c836a8eb4167169705f2ffed253bea25ff08ed3c98db37fe",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "verification/README.md": "c9bbe6c6e830ef572ddb6f2f1bf254e05b405b4d9eeed74118bc0203ad42fadc",
+    "verification/axiom-audits.json": "c2c7f9706c083a9061e78a42cc0bbb2348bdc9ee36c014bf455a9093086be069",
+    "verification/build.log": "0971ace7d260a95500ece29c081c413345b6480cbec861cda5873987a1da03c2",
+    "verification/comparator.log": "156d93cd2d5894423962b7b8840713ba81970bf1af29c7fd2018cfeb109f5754",
+    "verification/hermite-certificate.json": "060c6d6f1c9cf647aec2759b22789531073ef054f6240dafd130782b20368a94",
+    "verification/metadata.log": "6089f5f3bff6d3ce2617f40dd9bf78a85e78bedde1b403951bc7a930e8491d14",
+    "verification/port-adjustments.patch": "2aeaea18d9ebf266834e7cb9345c7f042619d4858bd182a1aa5c4d6b4459e5c0",
+    "verification/port-manifest.json": "3dfb02b575b4e6b484d73f089853fb04c254e797cb2cdea33fb4f54b1094f269",
+    "verification/regression.log": "60a660e1ca1ec5285dae95c92763dd87818dbb2a3655955f9a1a673890e6f89f",
+    "verification/tests.log": "97cda619f7ead40987383ecd56dd474a48373e8013797c71142fb90da0f14a3d"
+  }
+}

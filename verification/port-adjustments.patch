@@ -1,0 +1,109 @@
+--- a/Closure/PlanarNormalizedQuotientCompleteness.lean
++++ b/Closure/PlanarNormalizedQuotientCompleteness.lean
+@@ -32,7 +32,7 @@
+ set_option synthInstance.maxHeartbeats 1000000
+ set_option Elab.async false
+ 
+-private abbrev parameterFieldAlgebra (k : Type*) [Field k] :
++abbrev parameterFieldAlgebra (k : Type*) [Field k] :
+     Algebra k (Closure.Generic.ParamField k) := inferInstance
+ 
+ local instance parameterRationalAlgebra : Algebra ℚ (Closure.Generic.ParamField ℚ) :=
+--- a/Closure/PlanarStrongOrbitCompleteness.lean
++++ b/Closure/PlanarStrongOrbitCompleteness.lean
+@@ -191,7 +191,7 @@
+   · obtain ⟨R,hR⟩ := not_forall.mp hb
+     exact strongOrbit_of_nonconstant_character A V hV hnorm B R hR
+ 
+-private abbrev parameterFieldAlgebra (k : Type*) [Field k] : Algebra k (ParamField k) :=
++abbrev parameterFieldAlgebra (k : Type*) [Field k] : Algebra k (ParamField k) :=
+   inferInstance
+ 
+ local instance parameterRationalAlgebra : Algebra ℚ (ParamField ℚ) :=
+--- a/Closure/PlanarTangentRankCompleteness.lean
++++ b/Closure/PlanarTangentRankCompleteness.lean
+@@ -76,7 +76,7 @@
+ open Closure.PlanarPolynomial (FieldData)
+ open Closure.PlanarUnifiedCertificate (Valid)
+ 
+-private abbrev parameterFieldAlgebra (k : Type*) [Field k] : Algebra k (Generic.ParamField k) :=
++abbrev parameterFieldAlgebra (k : Type*) [Field k] : Algebra k (Generic.ParamField k) :=
+   inferInstance
+ 
+ local instance parameterRationalAlgebra : Algebra ℚ (Generic.ParamField ℚ) :=
+--- a/Closure/PlanarTransversalFiniteCheck.lean
++++ b/Closure/PlanarTransversalFiniteCheck.lean
+@@ -178,7 +178,12 @@
+       RationalResidueRoot.zeroTest q.2.2.numerator = false) ∧
+       (match RationalExecutable.check qs q.1 q.2.1 q.2.2 with
+        | .infiniteOrbit => true | _ => false) = true := by
+-    simpa only [check,Bool.and_eq_true,Bool.not_eq_true_eq_eq_false,d,z,q] using h
++    dsimp only [q, d, z]
++    cases hr : RationalExecutable.check qs
++        (data i c (eval ds u) (eval ds w)).1
++        (data i c (eval ds u) (eval ds w)).2.1
++        (data i c (eval ds u) (eval ds w)).2.2 <;>
++      simpa only [check, Bool.and_eq_true, Bool.not_eq_true_eq_eq_false, hr] using h
+   obtain ⟨⟨⟨hn,hc⟩,hs⟩,hcheck⟩ := he
+   have hcheck' : RationalExecutable.check qs q.1 q.2.1 q.2.2 = .infiniteOrbit := by
+     cases hq : RationalExecutable.check qs q.1 q.2.1 q.2.2 <;> simp_all
+@@ -212,7 +217,12 @@
+       RationalResidueRoot.zeroTest q.2.2.numerator = false) ∧
+       (match PlanarPolynomialOrbitBound.check q.1 q.2.1 q.2.2 with
+        | .infiniteOrbit => true | _ => false) = true := by
+-    simpa only [checkPolynomial,Bool.and_eq_true,Bool.not_eq_true_eq_eq_false,d,z,q] using h
++    dsimp only [q, d, z]
++    cases hr : PlanarPolynomialOrbitBound.check
++        (data i c (eval ds u) (eval ds w)).1
++        (data i c (eval ds u) (eval ds w)).2.1
++        (data i c (eval ds u) (eval ds w)).2.2 <;>
++      simpa only [checkPolynomial, Bool.and_eq_true, Bool.not_eq_true_eq_eq_false, hr] using h
+   obtain ⟨⟨⟨hn,hc⟩,hs⟩,hcheck⟩ := he
+   have hcheck' : PlanarPolynomialOrbitBound.check q.1 q.2.1 q.2.2 = .infiniteOrbit := by
+     cases hq : PlanarPolynomialOrbitBound.check q.1 q.2.1 q.2.2 <;> simp_all
+--- a/Closure/PlanarTransversalOrbit.lean
++++ b/Closure/PlanarTransversalOrbit.lean
+@@ -30,7 +30,7 @@
+ noncomputable section
+ local instance sliceRatFuncAlgebra : Algebra ℚ (RatFunc ℚ) :=
+   RatFunc.instAlgebraOfPolynomial ℚ ℚ
+-private abbrev parameterFieldAlgebra (k : Type*) [Field k] : Algebra k (ParamField k) := inferInstance
++abbrev parameterFieldAlgebra (k : Type*) [Field k] : Algebra k (ParamField k) := inferInstance
+ local instance paramAlgebra : Algebra ℚ (ParamField ℚ) := parameterFieldAlgebra ℚ
+ 
+ abbrev P2 := Closure.Generic.Poly ℚ
+--- a/Closure/PlanePolynomialSymbols.lean
++++ b/Closure/PlanePolynomialSymbols.lean
+@@ -89,9 +89,8 @@
+   by_contra hn
+   have hbelow := F.coefficients_below (Nat.lt_of_not_ge hn)
+   have hz : F.tangency.coeff F.tangency.natTrailingDegree = 0 := by
+-    change F.p.coeff F.tangency.natTrailingDegree -
+-      F.second.coeff F.tangency.natTrailingDegree = 0
+-    rw [hbelow.1, hbelow.2, sub_self]
++    change (F.p - F.second).coeff F.tangency.natTrailingDegree = 0
++    rw [coeff_sub, hbelow.1, hbelow.2, sub_self]
+   exact (coeff_natTrailingDegree_ne_zero.mpr (F.tangency_ne_zero_of_nonradial h)) hz
+ 
+ /-- The tangency multiplicity is exactly the lowest weight plus one. -/
+--- a/Closure/TangentRankTwo.lean
++++ b/Closure/TangentRankTwo.lean
+@@ -30,7 +30,7 @@
+ abbrev TangentLieSpan (A : LieSubalgebra k (PolyDer k)) (V : PolyDer k) :=
+   polynomialConstantsLieSpan A V
+ 
+-private theorem parameterEmbedding_linear_injective :
++theorem parameterEmbedding_linear_injective :
+     Function.Injective (parameterEmbedding k).toLinearMap := by
+   intro f g h
+   exact parameterEmbedding_injective k h
+--- a/Closure/TraceAlgebraicity.lean
++++ b/Closure/TraceAlgebraicity.lean
+@@ -5,6 +5,7 @@
+ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
+ public import Mathlib.RingTheory.Algebraic.Integral
+ public import Closure.FiniteInvariantSpan
++import Mathlib.LinearAlgebra.Matrix.Charpoly.Eigs
+ 
+ @[expose] public section
+ 

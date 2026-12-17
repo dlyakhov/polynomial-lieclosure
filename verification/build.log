@@ -1,0 +1,778 @@
+⚠ [3574/3611] Built Challenge (2.6s)
+warning: Challenge.lean:67:4: declaration uses `sorry`
+warning: Challenge.lean:70:4: declaration uses `sorry`
+warning: Challenge.lean:102:8: declaration uses `sorry`
+warning: Challenge.lean:106:8: declaration uses `sorry`
+warning: Challenge.lean:110:8: declaration uses `sorry`
+warning: Challenge.lean:115:8: declaration uses `sorry`
+warning: Challenge.lean:123:8: declaration uses `sorry`
+warning: Challenge.lean:128:8: declaration uses `sorry`
+warning: Challenge.lean:133:8: declaration uses `sorry`
+warning: Challenge.lean:138:8: declaration uses `sorry`
+✔ [3596/3618] Built Closure.RationalDifferentialOperator (2.9s)
+✔ [3597/3618] Built Closure.SingleOperatorClosure (2.9s)
+✔ [3598/3635] Built Closure.LaurentIndicial (2.0s)
+✔ [3607/3637] Built Closure.PlanarC1AlgebraicArithmetic (3.5s)
+✔ [3613/3637] Built Closure.PlaneSymbols (1.5s)
+✔ [3614/3644] Built Closure.RationalScalarIntegerRoot (2.5s)
+✔ [3615/3646] Built Closure.PlanePolynomialJets (1.3s)
+✔ [3617/3646] Built Closure.CyclicOperatorClosures (2.8s)
+✔ [3618/3646] Built Closure.RationalResidueRootTest (2.8s)
+✔ [3619/3646] Built Closure.PlaneRationalSymbols (2.3s)
+⚠ [3620/3647] Built Closure.PlanePolynomialSymbols (2.2s)
+warning: Closure/PlanePolynomialSymbols.lean:137:43: This simp argument is unused:
+  map_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bracketNumeratorQ, bracketQ, second, eulerDerivative, derivative_mul, derivative_X, one_mul,
+    map_sub, map_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlanePolynomialSymbols.lean:137:61: This simp argument is unused:
+  map_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bracketNumeratorQ, bracketQ, second, eulerDerivative, derivative_mul, derivative_X, one_mul,
+    map_add, map_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlanePolynomialSymbols.lean:182:50: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bracketNumeratorP, coeff_sub, coeff_add, coeff_C_mul,
+    (F.p_below.sub F.second_below).coeff_mul G.p_below.euler, hswapP, F.second_below.coeff_mul G.p_below, hswapSP,
+    coeff_eulerDerivative, Symbol.bracketVector, Symbol.kappa, symbol]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlanePolynomialSymbols.lean:189:50: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bracketNumeratorQ, coeff_sub, coeff_add, coeff_C_mul,
+    (F.p_below.sub F.second_below).coeff_mul G.second_below.euler, hswapQ, F.p_below.coeff_mul G.second_below, hswapPS,
+    F.second_below.coeff_mul G.second_below, coeff_eulerDerivative, Symbol.bracketVector, Symbol.kappa, symbol]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3621/3649] Built Closure.PlaneC1CombinationCompleteness (3.3s)
+✔ [3622/3652] Built Closure.PlaneSymbolBridge (1.4s)
+✔ [3623/3652] Built Closure.CyclicOrbitRelations (2.7s)
+✔ [3624/3654] Built Closure.LocalIndicialBound (3.0s)
+✔ [3625/3654] Built Closure.PlaneChartChange (1.8s)
+✔ [3626/3656] Built Closure.PlaneComplexDichotomy (1.1s)
+✔ [3627/3656] Built Closure.PlaneReflectDerivative (1.5s)
+✔ [3628/3656] Built Closure.PlaneC1PointStratification (2.5s)
+⚠ [3629/3657] Built Closure.PlaneMultiplicity (1.8s)
+warning: Closure/PlaneMultiplicity.lean:43:0: automatically included section variable(s) unused in theorem `Closure.Plane.BinaryFormData.multiplicity_some`:
+  [IsAlgClosed k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Closure/PlaneMultiplicity.lean:50:0: automatically included section variable(s) unused in theorem `Closure.Plane.BinaryFormData.multiplicity_none`:
+  [IsAlgClosed k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsAlgClosed k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Closure/PlaneMultiplicity.lean:54:31: This simp argument is unused:
+  hnone
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [multiplicity, divisor]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3630/3657] Built Closure.CyclicOrbitTransport (2.2s)
+✔ [3631/3657] Built Closure.PlaneSymbolChain (1.4s)
+✔ [3632/3657] Built Closure.PlaneChartDegree (1.6s)
+✔ [3633/3657] Built Closure.LaurentFiniteOrbitBound (2.7s)
+✔ [3634/3663] Built Closure.RationalLaurentExpansion (3.9s)
+✔ [3635/3663] Built Closure.PlaneChartSwap (1.9s)
+⚠ [3636/3665] Built Closure.PlaneFiltration (2.5s)
+warning: Closure/PlaneFiltration.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/PlaneFiltration.lean:70:2: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp at hcard
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+✔ [3637/3665] Built Closure.PlaneHomogenization (1.9s)
+⚠ [3638/3665] Built Closure.PlaneC1NegativeCover (2.7s)
+warning: Closure/PlaneC1NegativeCover.lean:139:18: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Closure/PlaneC1NegativeCover.lean:139:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Closure/PlaneC1NegativeCover.lean:253:4: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [3639/3668] Built Closure.RationalLocalOrbit (2.6s)
+✔ [3640/3669] Built Closure.PlaneLocalDichotomy (2.4s)
+✔ [3641/3669] Built Closure.PlaneJets (1.9s)
+✔ [3642/3680] Built Closure.PlaneTranslation (2.8s)
+✔ [3647/3680] Built Closure.PlaneTaylor (2.6s)
+✔ [3648/3680] Built Closure.GenericTaylor (3.9s)
+✔ [3649/3680] Built Closure.PlaneDerivationDichotomy (2.7s)
+✔ [3650/3680] Built Closure.RationalInfinityTransform (3.3s)
+✔ [3651/3680] Built Closure.PlaneTaylorJets (1.8s)
+✔ [3652/3680] Built Closure.GreedyIndependentBasis (2.6s)
+✔ [3653/3680] Built Closure.PlaneTaylorHomogeneous (2.3s)
+✔ [3654/3680] Built Closure.PlaneTaylorAt (1.6s)
+✔ [3655/3680] Built Closure.GenericRegularPoint (3.2s)
+✔ [3656/3680] Built Closure.PlaneHomogeneousWitness (3.1s)
+✔ [3657/3680] Built Closure.GenericTranslation (4.4s)
+✔ [3658/3680] Built Closure.GenericJets (4.0s)
+✔ [3659/3680] Built Closure.RationalInfinityBound (2.9s)
+✔ [3660/3680] Built Closure.PlanePointJets (2.2s)
+✔ [3661/3680] Built Closure.PlaneLocalWitness (2.9s)
+✔ [3662/3680] Built Closure.GenericParameters (6.9s)
+✔ [3663/3682] Built Closure.GenericAbelian (3.0s)
+⚠ [3664/3682] Built Closure.RationalInfinityCertificate (2.5s)
+warning: Closure/RationalInfinityCertificate.lean:42:0: automatically included section variable(s) unused in theorem `Closure.RationalInfinityCertificate.regular_certificate`:
+  [CharZero k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: Closure/RationalInfinityCertificate.lean:48:0: automatically included section variable(s) unused in theorem `Closure.RationalInfinityCertificate.singular_certificate`:
+  [CharZero k]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero k] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3665/3682] Built Closure.GenericFiniteOrders (3.0s)
+✔ [3666/3686] Built Closure.RationalInfinityIndicial (2.6s)
+✔ [3668/3688] Built Closure.RationalInfinityCertificateExistence (2.4s)
+✔ [3669/3688] Built Closure.CyclicMinimalPolynomial (2.7s)
+✔ [3671/3691] Built Closure.PlaneLocalOrder (3.8s)
+✔ [3672/3691] Built Closure.ExecutableRationalLinearAlgebra (2.5s)
+✔ [3673/3691] Built Closure.RationalInfinityDecision (2.1s)
+✔ [3674/3692] Built Closure.GenericBaseChange (4.8s)
+✔ [3675/3692] Built Closure.CyclicOrbitBasis (2.3s)
+⚠ [3676/3692] Built Closure.PlaneC1RationalCheck (2.6s)
+warning: Closure/PlaneC1RationalCheck.lean:42:28: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1RationalCheck.lean:45:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Closure/PlaneC1RationalCheck.lean:68:28: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Closure/PlaneC1RationalCheck.lean:70:20: This simp argument is unused:
+  hf
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlaneC1RationalCheck.lean:81:14: This simp argument is unused:
+  hf
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hz]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3677/3692] Built Closure.RationalOrbitWindows (2.7s)
+✔ [3678/3692] Built Closure.RationalInfinityInput (2.8s)
+✔ [3679/3698] Built Closure.RationalCramerRelation (3.8s)
+✔ [3680/3700] Built Closure.GenericPoint (3.5s)
+✔ [3681/3700] Built Closure.GenericFiniteBaseChange (4.1s)
+✔ [3682/3704] Built Closure.PlaneC1Certificate (2.5s)
+✔ [3684/3704] Built Closure.ExecutablePolynomial (2.8s)
+✔ [3685/3704] Built Closure.RationalPoleSupport (1.8s)
+✔ [3686/3704] Built Closure.RationalKernelExtraction (2.5s)
+✔ [3687/3704] Built Closure.RationalFinitePlace (2.5s)
+⚠ [3688/3704] Built Closure.ExecutablePolynomialDivision (2.4s)
+warning: Closure/ExecutablePolynomialDivision.lean:21:5: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: Closure/ExecutablePolynomialDivision.lean:54:24: This simp argument is unused:
+  h.2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [hz, h.1, and_self, dite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/ExecutablePolynomialDivision.lean:69:2: Unused tactic linter: `change
+  (sub p (mul q (monomial (p.natDegree - q.natDegree) p.leadingCoeff))).degree < p.degree` does nothing.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+✔ [3689/3705] Built Closure.ExecutableRational (2.8s)
+✔ [3690/3705] Built Closure.RationalPrefixMatrix (2.6s)
+✔ [3691/3706] Built Closure.ExecutableOrbitPolynomial (3.2s)
+✔ [3692/3706] Built Closure.GenericSpecialization (6.5s)
+✔ [3693/3709] Built Closure.RationalDenominatorAssembly (2.4s)
+✔ [3694/3709] Built Closure.ExecutablePolynomialMultiplicity (2.4s)
+✔ [3695/3709] Built Closure.RationalPrimeOrder (1.6s)
+✔ [3696/3709] Built Closure.PlanarC1AlgebraicQuotient (3.8s)
+✔ [3697/3709] Built Closure.RationalKernelTransport (2.5s)
+✔ [3698/3714] Built Closure.RationalFinitePoint (2.5s)
+✔ [3699/3719] Built Closure.RationalKernelMinimal (2.5s)
+✔ [3700/3720] Built Closure.RationalInputSupport (2.3s)
+✔ [3701/3720] Built Closure.GenericSpecializationComplex (3.1s)
+✔ [3702/3734] Built Closure.RationalFiniteIndicialLaurent (1.0s)
+✔ [3703/3734] Built Closure.RationalScalarExtension (2.5s)
+✔ [3704/3743] Built Closure.RationalResiduePencil (2.6s)
+✔ [3705/3757] Built Closure.RationalInputCover (2.2s)
+✔ [3706/3762] Built Closure.ExecutableRationalOrbit (2.8s)
+✔ [3707/3762] Built Closure.SingleOperatorStages (2.3s)
+✔ [3708/3762] Built Closure.RationalPrimeOrderLaurent (2.3s)
+✔ [3709/3762] Built Closure.CharacterStableGeneration (2.4s)
+✔ [3710/3762] Built Closure.Definitions (2.3s)
+✔ [3711/3762] Built Closure.RationalExecutablePrefix (2.1s)
+✔ [3712/3763] Built Closure.BoundedOrbitDecision (2.0s)
+✔ [3713/3763] Built Closure.RationalPrimeOrderLocalOrbit (2.0s)
+✔ [3714/3763] Built Closure.RationalRegularResidue (2.5s)
+✔ [3715/3763] Built Closure.OrderedOperatorWords (2.5s)
+✔ [3716/3763] Built Closure.Stages (2.5s)
+✔ [3717/3763] Built Closure.RationalAnnihilatorPrefix (2.6s)
+✔ [3718/3763] Built Closure.RationalFinitePoleCertificate (2.2s)
+✔ [3719/3763] Built Closure.RationalBoundDecision (2.4s)
+⚠ [3720/3767] Built Closure.LineCriterion (2.1s)
+warning: Closure/LineCriterion.lean:36:2: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+✔ [3721/3768] Built Closure.RationalFiniteIndicial (2.9s)
+✔ [3722/3768] Built Closure.RationalMinimalPrefix (2.2s)
+✔ [3723/3771] Built Closure.OrderedOperatorPowers (2.5s)
+✔ [3724/3771] Built Closure.RationalListBound (2.5s)
+⚠ [3725/3774] Built Closure.FiniteStages (2.5s)
+warning: Closure/FiniteStages.lean:35:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/FiniteStages.lean:38:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/FiniteStages.lean:49:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/FiniteStages.lean:77:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3726/3774] Built Closure.GenericCoefficientDerivation (2.7s)
+✔ [3727/3774] Built Closure.RationalRawFractionLocal (2.5s)
+✔ [3729/3774] Built Closure.RationalFiniteIndicialDecision (2.7s)
+✔ [3730/3778] Built Closure.SequentialOperatorClosures (2.5s)
+✔ [3731/3785] Built Closure.GenericPrimitiveDirection (3.3s)
+✔ [3732/3785] Built Closure.ExecutableLieClosure (3.2s)
+✔ [3733/3794] Built Closure.RationalFiniteInputData (2.0s)
+✔ [3740/3794] Built Closure.RationalFinitePoleDecision (3.0s)
+✔ [3741/3846] Built Closure.SequentialOrbitTransport (3.0s)
+✔ [3793/3848] Built Closure.GenericMovingJet (4.5s)
+✔ [3794/3849] Built Closure.SequentialOrbitCertificates (2.9s)
+✔ [3795/3851] Built Closure.RankThreeSimple (2.0s)
+✔ [3797/3853] Built Closure.RationalFiniteInput (3.0s)
+✔ [3800/3853] Built Closure.RationalCommonConstants (3.5s)
+✔ [3802/3853] Built Closure.GenericDirectionScaling (2.4s)
+✔ [3803/3854] Built Closure.GenericParameterAction (3.1s)
+✔ [3805/3858] Built Closure.SequentialOrbitAlternative (2.6s)
+✔ [3806/3858] Built Closure.FiniteInvariantSpan (1.0s)
+✔ [3810/3859] Built Closure.RationalGlobalInputData (2.5s)
+✔ [3811/3859] Built Closure.RationalAlgebraicConstants (2.9s)
+✔ [3812/3864] Built Closure.PairingDescent (1.8s)
+✔ [3813/3871] Built Closure.TraceAlgebraicity (2.6s)
+✔ [3814/3871] Built Closure.DifferentialTaylor (2.2s)
+✔ [3815/3873] Built Closure.GenericNormalization (3.0s)
+✔ [3816/3876] Built Closure.DifferentialWronskianKernel (2.1s)
+✔ [3817/3882] Built Closure.RationalGlobalInput (3.4s)
+✔ [3818/3882] Built Closure.FormalLineOrder (1.0s)
+✔ [3819/3887] Built Closure.LieScalarDescent (2.0s)
+✔ [3820/3900] Built Closure.TangentQuotient (2.0s)
+✔ [3821/3900] Built Closure.FormalLineFiniteJets (2.1s)
+✔ [3822/3900] Built Closure.GenericPrimitiveNormalization (4.0s)
+✔ [3823/3900] Built Closure.RationalExecutableDecision (3.2s)
+✔ [3824/3900] Built Closure.TangentIdealGeneration (3.5s)
+✔ [3825/3902] Built Closure.FormalLineBound (2.1s)
+✔ [3826/3915] Built Closure.LineDegreeBound (3.8s)
+✔ [3827/3915] Built Closure.TangentRational (3.1s)
+✔ [3828/3915] Built Closure.RationalAnnihilatorDecision (2.9s)
+✔ [3829/3925] Built Closure.TangentPolynomial (4.5s)
+✔ [3830/3925] Built Closure.GenericDirectionTest (3.5s)
+⚠ [3832/3927] Built Closure.LineDerivationBound (3.7s)
+warning: Closure/LineDerivationBound.lean:89:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/LineDerivationBound.lean:92:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3834/3928] Built Closure.RationalMinimalAnnihilator (2.8s)
+✔ [3835/3928] Built Closure.TangentRationalExtension (4.9s)
+✔ [3836/3929] Built Closure.GenericDirectionUniqueness (3.8s)
+⚠ [3837/3929] Built Closure.LineCriterionComplete (3.5s)
+warning: Closure/LineCriterionComplete.lean:65:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/LineCriterionComplete.lean:67:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/LineCriterionComplete.lean:90:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3838/3929] Built Closure.RationalOrbitDimension (3.5s)
+✔ [3839/3930] Built Closure.TangentIdeal (5.9s)
+✔ [3840/3930] Built Closure.FiniteQuotientStages (2.7s)
+✔ [3841/3930] Built Closure.RationalOrbitBasis (3.1s)
+✔ [3842/3930] Built Closure.GenericAlternative (4.5s)
+✔ [3843/3930] Built Closure.TangentFiniteReduction (3.6s)
+✔ [3844/3933] Built Closure.RationalOrbitCover (2.3s)
+✔ [3845/3933] Built Closure.TangentGenerated (3.2s)
+✔ [3846/3933] Built Closure.TangentConstants (8.4s)
+✔ [3847/3933] Built Closure.RationalListSpan (2.6s)
+✔ [3848/3935] Built Closure.TangentDeterminantQuotient (3.9s)
+✔ [3849/3935] Built Closure.SubspaceOperatorWords (2.4s)
+✔ [3850/3935] Built Closure.ScalarQuotientOperators (3.3s)
+✔ [3851/3935] Built Closure.RationalListClosure (2.0s)
+✔ [3852/3935] Built Closure.DifferentialWronskian (2.0s)
+✔ [3853/3935] Built Closure.TangentResidualReduction (3.2s)
+✔ [3854/3939] Built Closure.TangentConstantFieldQuotient (2.9s)
+✔ [3855/3939] Built Closure.QuotientOrderedGeneration (2.2s)
+✔ [3856/3939] Built Closure.IdealOperatorWords (2.3s)
+✔ [3857/3939] Built Closure.RationalSequentialClosure (3.1s)
+✔ [3858/3939] Built Closure.TangentWronskian (5.2s)
+✔ [3859/3940] Built Closure.AbelianScalarCoordinates (4.6s)
+✔ [3860/3940] Built Closure.TangentFirstIntegralQuotient (11s)
+✔ [3861/3940] Built Closure.DifferentialTangentBound (7.1s)
+✔ [3862/3943] Built Closure.RationalMixedClosure (2.9s)
+✔ [3863/3946] Built Closure.PolynomialTangentLine (4.7s)
+✔ [3864/3946] Built Closure.DifferentialBaseFieldBound (2.5s)
+✔ [3865/3946] Built Closure.AbelianScalarAction (4.9s)
+✔ [3866/3946] Built Closure.TangentCoefficientAction (4.7s)
+✔ [3867/3946] Built Closure.RationalClosureBounds (2.5s)
+✔ [3868/3946] Built Closure.TangentRankObstruction (5.1s)
+✔ [3869/3946] Built Closure.TangentFirstIntegralFaithful (6.8s)
+✔ [3870/3949] Built Closure.RankTwoStructure (3.5s)
+✔ [3871/3949] Built Closure.AbelianScalarWords (3.2s)
+✔ [3872/3949] Built Closure.PolynomialOrbitModel (2.7s)
+✔ [3874/3952] Built Closure.AffineBaseSubspace (2.6s)
+✔ [3875/3956] Built Closure.RankTwoNormalizer (2.3s)
+✔ [3876/3956] Built Closure.PolynomialOrbitSolver (3.7s)
+✔ [3877/3956] Built Closure.PolynomialAbelianScalar (7.2s)
+✔ [3878/3959] Built Closure.TriangularPolynomialModel (6.2s)
+✔ [3879/3964] Built Closure.TriangularPolynomialData (2.0s)
+✔ [3880/3964] Built Closure.SemilinearCharacter (3.1s)
+✔ [3881/3964] Built Closure.TransverseCoefficient (14s)
+✔ [3882/3965] Built Closure.RationalEigenOrbit (7.2s)
+✔ [3883/3965] Built Closure.PlanarC1AlgebraicEncoding (2.9s)
+✔ [3885/3976] Built Closure.PlanarPolynomialOrbitBound (3.2s)
+✔ [3886/3976] Built Closure.PolynomialScalarOrbitWitness (6.3s)
+✔ [3887/3976] Built Closure.TriangularPolynomialSolver (4.5s)
+✔ [3888/3976] Built Closure.TangentTransverseBound (5.0s)
+⚠ [3889/3976] Built Closure.PlanarTransversalUniqueness (3.0s)
+warning: Closure/PlanarTransversalUniqueness.lean:17:0: automatically included section variable(s) unused in theorem `Closure.PlanarTransversalUniqueness.coeff_mul_of_below`:
+  [CharZero K]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CharZero K] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+✔ [3890/3976] Built Closure.TriangularFieldIndependence (4.0s)
+✔ [3891/3976] Built Closure.TangentC4 (4.3s)
+✔ [3892/3976] Built Closure.TangentQuotientCriterion (4.4s)
+✔ [3893/3976] Built Closure.TriangularPolynomialBasisData (3.0s)
+✔ [3894/3976] Built Closure.PlanarPolynomialData (4.2s)
+✔ [3895/3976] Built Closure.TangentConstantsSpan (36s)
+✔ [3896/3976] Built Closure.TriangularPolynomialBasis (6.3s)
+✔ [3897/3976] Built Closure.PlanarTriangularRecognition (2.9s)
+✔ [3898/3976] Built Closure.PlaneC1RationalTaylorBridge (3.2s)
+✔ [3899/3976] Built Closure.PlanarFieldIndependence (3.3s)
+✔ [3900/3976] Built Closure.TriangularModelDiscovery (2.7s)
+✔ [3901/3976] Built Closure.PlanarTransverseTest (3.8s)
+✔ [3902/3976] Built Closure.PlanarCoordinateSwap (4.6s)
+✔ [3903/3976] Built Closure.PlaneC1SymbolCoefficientBridge (2.5s)
+✔ [3904/3976] Built Closure.PlanarPolynomialCoordinatesData (2.6s)
+✔ [3905/3976] Built Closure.PlanarPrimitiveCertificate (2.6s)
+✔ [3906/3976] Built Closure.PlanarPolynomialClosure (4.3s)
+✔ [3907/3976] Built Closure.PlanarPolynomialGrid (2.5s)
+✔ [3908/3976] Built Closure.PlanarDirectionEncoding (2.3s)
+⚠ [3909/3976] Built Closure.PlanarC1WordBridge (3.3s)
+warning: Closure/PlanarC1WordBridge.lean:125:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3910/3976] Built Closure.PlanarAutomaticModel (2.9s)
+✔ [3911/3976] Built Closure.PlanarDirectionTests (2.5s)
+✔ [3912/3976] Built Closure.PlanarAutomaticSolverData (2.9s)
+✔ [3913/3976] Built Closure.PlanarPolynomialCoordinates (3.1s)
+✔ [3914/3976] Built Closure.PlanarDirectionDiscovery (4.0s)
+✔ [3915/3976] Built Closure.PlanarPrimitiveFactor (2.5s)
+✔ [3916/3976] Built Closure.PlanarPreparedTangentIdeal (2.7s)
+✔ [3917/3976] Built Closure.PlanarMultiplierCertificates (2.4s)
+✔ [3918/3976] Built Closure.PlanarTransverseQuotientStages (2.7s)
+✔ [3919/3976] Built Closure.PlanarPolynomialMultiplier (2.8s)
+✔ [3920/3976] Built Closure.RationalTangentRankThree (29s)
+✔ [3921/3976] Built Closure.PlanarTangentResidualData (3.5s)
+✔ [3922/3976] Built Closure.PlanarCertificateVerification (2.7s)
+✔ [3923/3976] Built Closure.TangentSpanNormalizer (32s)
+✔ [3924/3976] Built Closure.PlanarTransverseQuotient (3.1s)
+⚠ [3925/3976] Built Closure.PlanarC1ConcreteProof (2.5s)
+warning: Closure/PlanarC1ConcreteProof.lean:36:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlanarC1ConcreteProof.lean:38:82: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Closure/PlanarC1ConcreteProof.lean:96:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlanarC1ConcreteProof.lean:97:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+✔ [3926/3976] Built Closure.PlanarTangentResidualReduction (3.9s)
+✔ [3927/3976] Built Closure.TangentC2 (6.0s)
+⚠ [3928/3976] Built Closure.PlaneC1AlgebraicDirection (2.8s)
+warning: Closure/PlaneC1AlgebraicDirection.lean:87:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3929/3976] Built Closure.PlanarTangentResidualAutomatic (2.6s)
+✔ [3930/3976] Built Closure.PlanarC1FiniteSymbolBridge (2.5s)
+⚠ [3931/3976] Built Closure.PlaneC1AlgebraicPoint (3.7s)
+warning: Closure/PlaneC1AlgebraicPoint.lean:103:8: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1AlgebraicPoint.lean:107:43: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Closure/PlaneC1AlgebraicPoint.lean:213:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3932/3976] Built Closure.PlanarTangentResidualScalar (3.7s)
+✔ [3933/3976] Built Closure.PlanarScalarInfinity (4.2s)
+⚠ [3934/3976] Built Closure.PlaneC1NegativeGeometry (4.6s)
+warning: Closure/PlaneC1NegativeGeometry.lean:94:13: This simp argument is unused:
+  map_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_pow, map_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlaneC1NegativeGeometry.lean:94:22: This simp argument is unused:
+  map_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, map_natCast]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlaneC1NegativeGeometry.lean:112:31: `if_true` has been deprecated: Use `ite_true` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵t̵r̵u̵e̵i̲t̲e̲_̲t̲r̲u̲e̲
+warning: Closure/PlaneC1NegativeGeometry.lean:121:24: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:131:48: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+warning: Closure/PlaneC1NegativeGeometry.lean:151:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:168:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:170:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:175:23: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:177:6: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:219:44: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Closure/PlaneC1NegativeGeometry.lean:219:44: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Closure/PlaneC1NegativeGeometry.lean:258:41: `if_false` has been deprecated: Use `ite_false` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵f̵a̵l̵s̵e̵i̲t̲e̲_̲f̲a̲l̲s̲e̲
+warning: Closure/PlaneC1NegativeGeometry.lean:265:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:268:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:277:18: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:281:18: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:256:24: This simp argument is unused:
+  Polynomial.coeff_X_mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlaneC1NegativeGeometry.lean:273:24: This simp argument is unused:
+  Polynomial.coeff_X_mul_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlaneC1NegativeGeometry.lean:369:37: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+warning: Closure/PlaneC1NegativeGeometry.lean:381:37: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+✔ [3935/3976] Built Closure.PlanarTangentModel (4.9s)
+✔ [3936/3976] Built Closure.PlanarPrimitiveExistence (37s)
+✔ [3937/3976] Built Closure.PlanarDirectionDiscoveryComplete (2.0s)
+✔ [3938/3976] Built Closure.PlanarPrimitiveConstruction (3.0s)
+⚠ [3939/3976] Built Closure.PlaneC1FiniteStageGeometry (5.6s)
+warning: Closure/PlaneC1FiniteStageGeometry.lean:175:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/PlaneC1FiniteStageGeometry.lean:299:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3940/3976] Built Closure.PlanarScalarBasisTransport (5.8s)
+✔ [3941/3976] Built Closure.PlanarRankOnePreparation (2.9s)
+✔ [3942/3976] Built Closure.PlanarScalarBasisTransportOrbit (2.0s)
+⚠ [3943/3976] Built Closure.PlanarUnifiedCertificate (4.3s)
+warning: Closure/PlanarUnifiedCertificate.lean:185:66: `simp` already closes the goal
+
+Hint: Use `simp` instead of `simpa`:
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: Closure/PlanarUnifiedCertificate.lean:193:23: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Closure/PlanarUnifiedCertificate.lean:193:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: Closure/PlanarUnifiedCertificate.lean:201:56: Unused tactic linter: `<;>` should be replaced with `;` or be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: Closure/PlanarUnifiedCertificate.lean:201:56: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+✔ [3944/3976] Built Closure.PlanarFiniteCertificateCompleteness (3.0s)
+✔ [3945/3976] Built Closure.PlanarFiniteStageExhaustion (4.1s)
+✔ [3946/3976] Built Closure.PlanarGenericCertificateAlternative (3.7s)
+⚠ [3947/3976] Built Closure.PlanarTangentRankCompleteness (8.1s)
+warning: Closure/PlanarTangentRankCompleteness.lean:47:6: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/PlanarTangentRankCompleteness.lean:49:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/PlanarTangentRankCompleteness.lean:50:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/PlanarTangentRankCompleteness.lean:112:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: Closure/PlanarTangentRankCompleteness.lean:170:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3948/3976] Built Closure.PlanarRationalLocalExistence (4.2s)
+⚠ [3949/3976] Built Closure.PlanarTransversalOrbit (12s)
+warning: Closure/PlanarTransversalOrbit.lean:79:17: This simp argument is unused:
+  MvPolynomial.pderiv_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [map_mul, map_add, Derivation.leibniz, smul_eq_mul, hf]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3950/3976] Built Closure.TangentRankTwo (40s)
+✔ [3951/3976] Built Closure.PlanarTransversalFiniteCheck (5.2s)
+✔ [3952/3976] Built Closure.PlanarC1AlgebraicExistence (6.0s)
+✔ [3953/3976] Built Closure.PlanarTransversalInjectivity (5.5s)
+⚠ [3954/3976] Built Closure.PlanarC1TaylorData (6.1s)
+warning: Closure/PlanarC1TaylorData.lean:147:30: This simp argument is unused:
+  Polynomial.coeff_C_mul_X_pow
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rowHead, hj, he, hm, Ne.symm hm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: Closure/PlanarC1TaylorData.lean:147:59: This simp argument is unused:
+  hm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [rowHead, hj, he, Polynomial.coeff_C_mul_X_pow, Ne.symm hm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3955/3976] Built Closure.TangentRankOne (15s)
+✔ [3956/3976] Built Closure.PlanarC1AlgebraicFiniteCheck (5.7s)
+✔ [3957/3976] Built Closure.TangentRankTwoReduction (17s)
+✔ [3958/3976] Built Closure.TangentRankTwoOrbit (14s)
+✔ [3959/3976] Built Closure.TangentRankTwoAlternative (6.3s)
+✔ [3960/3976] Built Closure.TangentRankTwoScalar (13s)
+✔ [3961/3976] Built Closure.TangentScalarAlternative (10s)
+✔ [3962/3976] Built Closure.PolynomialOrderedGeneration (7.6s)
+✔ [3963/3976] Built Closure.PolynomialSequentialReduction (6.8s)
+✔ [3964/3976] Built Closure.PolynomialSequentialAlternative (3.7s)
+✔ [3965/3976] Built Closure.PlanarNormalizedQuotientCompleteness (7.2s)
+⚠ [3966/3976] Built Closure.PlanarFourCertificateCompleteness (3.7s)
+warning: Closure/PlanarFourCertificateCompleteness.lean:117:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [3967/3976] Built Closure.PlanarFairSearch (3.6s)
+⚠ [3968/3976] Built Closure.PlanarFiniteCodeSearch (2.8s)
+warning: Closure/PlanarFiniteCodeSearch.lean:91:41: This simp argument is unused:
+  Function.comp_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [decodeWords, encodeWords, packFour, he]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3969/3976] Built Closure.PlanarC1AlgebraicCodeSearch (2.0s)
+✔ [3970/3976] Built Closure.PlanarStrongOrbitCompleteness (11s)
+✔ [3971/3976] Built Closure.PlanarTransversalCompleteness (2.5s)
+✔ [3972/3976] Built Closure.PlanarTransversalCodeSearch (2.0s)
+✔ [3973/3976] Built Closure.PlanarEffectiveDecision (5.9s)
+✔ [3974/3976] Built Closure.PlanarCertifiedDecision (4.0s)
+✔ [3975/3976] Built Solution (2.7s)
+Build completed successfully (3976 jobs).

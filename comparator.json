@@ -1,0 +1,23 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "PlanarLie.input_covers_plane",
+    "PlanarLie.solve_total",
+    "PlanarLie.finite_iff",
+    "PlanarLie.finite_basis",
+    "PlanarLie.infinite_iff",
+    "PlanarLie.returned_certificate_checks",
+    "PlanarLie.replay_sound",
+    "PlanarLie.complex_finite_iff"
+  ],
+  "definition_names": [
+    "Closure.PlanarCertifiedDecision.solveWithCertificate",
+    "Closure.PlanarCertifiedDecision.replay"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

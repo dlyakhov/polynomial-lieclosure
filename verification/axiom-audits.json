@@ -1,0 +1,289 @@
+{
+  "API": {
+    "Closure.PlanarCertifiedDecision.replay_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.replay_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.replay_sound_complex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.certificateAt_spec": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.certificateAt_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.certificateAt_complete": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.decode_encodePayload": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.replay_makeC1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.replay_makeC2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.replay_makeC3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.replay_makeC4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.replay_decodes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.round_finite_closed": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.round_infinite_checked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.eventually_decisive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_decisive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_not_pending": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_certificate_checked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_certificate_at_budget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_certificate_valid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_certificate_decodes": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_finite_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_infinite_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_finite_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_complex_infinite_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solve_complex_finite_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.agrees_infinite": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solveWithHint_checked": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solveWithHint_not_pending": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solveWithHint_finite_basis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.replay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.certificateAt": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.encodePayload": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.decodePayload": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.makeC1": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.makeC2": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.makeC3": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.makeC4": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.round": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.firstBudget": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solveWithCertificate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.solveWithHint": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.certificateJson": [
+      "propext"
+    ],
+    "Closure.PlanarCertifiedDecision.certificateBundleJson": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "regression": {
+    "Stage38DRegression.c1_replay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.c2_replay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.c3_replay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.c4_replay": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.c1_wrong_point": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.c2_wrong_triple": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.c3_wrong_axis": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.c3_changed_input": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.c4_wrong_primitive": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.hermite_recovered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.hermite_recovered_sound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.hermite_recovered_complex": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "Stage38DRegression.hermite_payload_recovered": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  }
+}

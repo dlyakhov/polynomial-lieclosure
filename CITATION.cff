@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite this Lean formalization and the accompanying preprint."
+type: software
+title: "Deciding finite-dimensionality of Lie algebras of planar polynomial vector fields in Lean"
+authors:
+  - family-names: Lyakhov
+    given-names: Dmitry
+version: "0.1.0"
+license: Apache-2.0
+references:
+  - type: article
+    status: preprint
+    authors:
+      - family-names: Lyakhov
+        given-names: Dmitry
+    title: "An algorithmic criterion for finite-dimensionality of Lie algebras of planar polynomial vector fields"
+    year: 2026
+    url: "https://arxiv.org/abs/2612.26469v1"

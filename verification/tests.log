@@ -1,0 +1,7 @@
+PASS: 65 axiom checks (8 compared theorems, 44 API declarations, 13 regression theorems)
+empty: CERTIFIED SOLVER PASS dimension 0
+quadratic: CERTIFIED SOLVER PASS dimension 3
+Hermite: CERTIFIED HINT PASS
+invalid hint fallback: PASS
+PASS: C1-C4 replay, negative controls and Hermite certificate C3/3250
+PASS: README example
