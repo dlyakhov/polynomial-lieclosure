@@ -134,7 +134,7 @@ on a selected commit. The workflow does not submit the project to the registry.
 ## Authorship and citation
 
 Dmitry Lyakhov is the author and responsible maintainer. AI assistants contributed
-to the mathematics, Lean proofs, debugging, module port and verification under
+to the Lean proofs, debugging, module port and verification under
 his direction. [formalization.yaml](formalization.yaml) records the scope,
 automation and review history. [CITATION.cff](CITATION.cff) identifies the
 software and the companion preprint. The repository license applies to this
